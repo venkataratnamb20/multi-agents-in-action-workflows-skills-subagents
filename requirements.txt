@@ -1,0 +1,12 @@
+pyyaml
+python-dotenv
+jupyterlab
+gradio
+numpy
+pandas
+openai
+langchain[all]
+langgraph
+langchain-openai
+langchain-groq
+
